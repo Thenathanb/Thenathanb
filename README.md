@@ -1,5 +1,7 @@
 <h1 align="center">Whats up I'm Nathan Bakare</h1>
 <h3 align="center">19 year old Full Stack developer</h3>
+<h3 align="center">Studying Computer Engineering @ UH</h3>
+
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
