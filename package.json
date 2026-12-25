@@ -1,0 +1,12 @@
+{
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build-assets.mjs"
+  },
+  "devDependencies": {
+    "@fontsource/geist-sans": "^5.3.1",
+    "opentype.js": "^1.3.4",
+    "simple-icons": "^16.41.0"
+  }
+}
