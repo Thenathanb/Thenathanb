@@ -4,9 +4,7 @@
 
 <p align="center">
   <a href="https://nathanbakare.vercel.app/#home"><b>nathanbakare.vercel.app</b></a> &nbsp;·&nbsp;
-  <a href="https://linkedin.com/in/nathan-bakare-b7b0b3326">linkedin</a> &nbsp;·&nbsp;
-  <a href="https://instagram.com/nathanbakare">instagram</a> &nbsp;·&nbsp;
-  <a href="https://www.youtube.com/channel/UCFzH2koHWIMf3u0L4JRgegw">youtube</a>
+  <a href="https://linkedin.com/in/nathan-bakare-b7b0b3326">linkedin</a>
 </p>
 
 #### about
