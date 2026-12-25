@@ -62,18 +62,19 @@ save('header', t => {
     if (i === 4) nav += `<rect x="${nx}" y="53" width="${w}" height="1.200" fill="${t.text}"/>`;
     nx -= 20;
   }
-  const typed = PROMPTS.map((p, pi) => F[400].getPaths(p, X + 22, 271, 15.5).map((g, ci) => {
+  const typed = PROMPTS.map((p, pi) => `<g class="p${pi ? '' : ' first'}" style="animation-delay:${pi * SLOT}s">` + F[400].getPaths(p, X + 22, 271, 15.5).map((g, ci) => {
     const d = g.toPathData(2);
     return d && `<path class="c${pi ? '' : ' first'}" style="animation-delay:${(pi * SLOT + ci * .05).toFixed(2)}s" d="${d}"/>`;
-  }).join('')).join('');
+  }).join('') + '</g>').join('');
   const hi = "hi, i'm nathan", hiW = width(hi, 40, 600, -.03);
   return svg(W, H, "hi, i'm nathan. ece student at the university of houston.", `
 <style>
-.c{opacity:0;animation:t ${CYCLE}s linear infinite}
-@keyframes t{0%,${(100 / PROMPTS.length - 12).toFixed(1)}%{opacity:1}${(100 / PROMPTS.length - 11.9).toFixed(1)}%,100%{opacity:0}}
+.c,.p{opacity:0;animation:t ${CYCLE}s linear infinite}.p{animation-name:p}
+@keyframes t{0%,50%{opacity:1}50.1%,100%{opacity:0}}
+@keyframes p{0%,${(100 / PROMPTS.length - 3).toFixed(1)}%{opacity:1}${(100 / PROMPTS.length - 2.9).toFixed(1)}%,100%{opacity:0}}
 .a{animation:d 14s ease-in-out infinite alternate}.b{animation:d 18s ease-in-out infinite alternate-reverse}
 @keyframes d{from{transform:translate(-24px,8px)}to{transform:translate(28px,-10px)}}
-@media (prefers-reduced-motion:reduce){.c,.a,.b{animation:none}.first{opacity:1}}
+@media (prefers-reduced-motion:reduce){.c,.p,.a,.b{animation:none}.first{opacity:1}}
 </style>
 <defs><clipPath id="r"><rect width="${W}" height="${H}" rx="20"/></clipPath>
 <radialGradient id="ga"><stop stop-color="${t.glowA}" stop-opacity="${t.glow}"/><stop offset="1" stop-color="${t.glowA}" stop-opacity="0"/></radialGradient>
