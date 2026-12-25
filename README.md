@@ -3,7 +3,7 @@
 <a href="https://nathanbakare.vercel.app/#home"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/header-dark.svg"/><img src="./assets/header-light.svg" width="100%" alt="hi, i'm nathan. ece student at the university of houston, most recently a software developer co-op on ibm openrag."/></picture></a>
 
 <p align="center">
-  <a href="https://nathanbakare.com"><b>nathanbakare.com</b></a> &nbsp;·&nbsp;
+  <a href="https://nathanbakare.vercel.app/#home"><b>nathanbakare.vercel.app</b></a> &nbsp;·&nbsp;
   <a href="https://linkedin.com/in/nathan-bakare-b7b0b3326">linkedin</a> &nbsp;·&nbsp;
   <a href="https://instagram.com/nathanbakare">instagram</a> &nbsp;·&nbsp;
   <a href="https://www.youtube.com/channel/UCFzH2koHWIMf3u0L4JRgegw">youtube</a>
