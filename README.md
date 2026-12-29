@@ -4,12 +4,12 @@
 
 <p align="center">
   <a href="https://nathanbakare.vercel.app/#home"><b>nathanbakare.vercel.app</b></a> &nbsp;·&nbsp;
-  <a href="https://linkedin.com/in/nathan-bakare-b7b0b3326">linkedin</a>
+  <a href="https://linkedin.com/in/nathanbakare">linkedin</a>
 </p>
 
 #### about
 
-i love talking about software, startups, and the tech community, so [let's chat](https://linkedin.com/in/nathan-bakare-b7b0b3326). ece student at the **university of houston**. most recently a software developer co-op on **ibm openrag**, after a software engineer internship at **jpmorgan chase**. outside of school, i record content, play pickleball, and watch a lot of tv shows.
+i love talking about software, startups, and the tech community, so [let's chat](https://linkedin.com/in/nathanbakare). ece student at the **university of houston**. most recently a software developer co-op on **ibm openrag**, after a software engineer internship at **jpmorgan chase**. outside of school, i record content, play pickleball, and watch a lot of tv shows.
 
 looking for **2027 internships**.
 
